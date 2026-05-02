@@ -80,7 +80,7 @@ while running:
     # Вычисляем ширину набранного текста, чтобы понять, насколько сдвинуть всю строку
     offset_x = font.size(target_text[:current_index])[0]
 
-    # Рисуем "целевой" серый текст со смещением
+    # Рисуем "целевой" серый текст со смещениемё
     gray_img = font.render(target_text, True, GRAY)
     screen.blit(gray_img, (FOCUS_X - offset_x, TARGET_Y))
 
